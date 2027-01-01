@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Once the production domain is connected, add a Sitemap line here,
+# for example: Sitemap: https://YOUR-DOMAIN/sitemap.xml
